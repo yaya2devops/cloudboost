@@ -1,4 +1,4 @@
-# [CloudBoost - Compressed Material](https://az.ya-ya.tech/)
+# [CloudBoost - Compressed Material](https://boost.yaya.qa/)
 
 <img class="img" src="Banner.png" alt="Hey">
 
@@ -78,6 +78,7 @@ To display the certification badge you decided to work on, on the UI, add the mo
 ```
 Just do it✔️; it could be the thing that opens doors you never imagined.
 > Whatever insights you gained, I passionately welcome them. :tada:
+
 
 
 
